@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="fundo-curvo"></div>
+
+    <div class="card"></div>
+        <header class="menu2">
+           <nav>
+              <a href="#sobrepag">Sobre</a>
+              <a href="#habilidadepag">Habilidades</a>
+              <a href="#projetospag">Projetos</a>
+              <a href="#contatopag">Contato</a>
+              <a href="https://github.com/SamaraMarcelina" target="_blank">
+                <label class="switch">
+                  <input type="checkbox" onclick="dark()">
+                  <span class="slider round"></span>
+                </label>
+
+               <img src="git.png" alt="GitHub" class="icone-github"></a>
+            </nav>
+         </header>
+ <div id="particle-bg"></div>
+        
+  <div>
+    <p id="ola"> Olá, meu nome é</p>
+  </div>
+     
+    <div class="nome"> 
+        <h1 id="sama">Samara <br> Marcelina</h1>
+    </div>
+
+    <div class="h2" id="sobrepag"><h2>sobre</h2></div>
+    <div class="h3"><h3>um pouco sobre mim</h3></div>
+
+    <div class="tudo">
+        <div class="teste">
+            <img id="foto" src="minhafoto.jpg" alt="" class="habilidadepag">
+           
+        </div>
+        
+        <div id="text">
+         <p>
+             Sou estudante do curso técnico em Informática e tenho facilidade em aprender novos conteúdos e tecnologias. Tenho interesse na área de desenvolvimento e pretendo seguir carreira como desenvolvedora back-end, sempre buscando aprimorar meus conhecimentos e habilidades para criar soluções eficientes e de qualidade. 
+         </p>
+         <p>
+             Minha trajetória anterior como empreendedora deixou-me com lições valiosas sobre a importância da criatividade, empatia e trabalho em equipe. Agora, meu foco está em aplicar essas habilidades para criar experiências digitais impactantes e intuitivas que ressoem com os usuários.
+         </p>
+         <p>
+             Entendo que a busca pela excelência é um compromisso contínuo, e acredito que a evolução constante é a chave para alcançá-la. Cada projeto que empreendo é uma oportunidade de aprendizado, e estou ansiosa para aplicar minhas habilidades e conhecimentos no vasto e fascinante universo da criação digital.
+         </p>
+         <p>
+             Meu portfólio é uma vitrine do que já alcancei, mas também reflete minha constante busca por aprimoramento. Estou animada para explorar novas conexões e oportunidades, e para compartilhar a jornada à medida que ela se desdobra.
+         </p>
+        </div>
+    </div>
+
+    <div id="habilidadepag" class="h">
+        <h2>habilidades</h2>
+    </div>
+    <div class="hh"><h3>Linguagens e Tecnologias</h3></div>
+
+<section class="cards">
+    <div class="card1"><span class="texto-card">HTML5</span></div>
+    <div class="card1"><span class="texto-card">CSS3</span></div>
+    <div class="card1"><span class="texto-card">MySQL</span></div>
+    <div class="card1"><span class="texto-card">C#</span></div>
+    <div class="card1"><span class="texto-card">Figma</span></div>
+    <div class="card1"><span class="texto-card">Pacote Office</span></div>
+</section>
+  
+    <div id="projetospag" class="h">
+        <h2>projetos</h2>
+    </div>
+    <div class="hh"><h3>Clique em um projeto para ver mais detalhes</h3></div>
+
+   <!-- Seção projetos -->
+ <section class="projetos" id="projetospag">
+   
+    <div class="grade-projetos">
+      <!-- Projeto 1 -->
+      <div class="card-projeto"
+          data-titulo="Red Burguer"
+          data-descricao="Site de uma hamburgueria fictícia, moderno e responsivo. Desenvolvido com HTML e CSS."
+          data-imagem="projeto1.png"
+          data-link="https://samaramarcelina.github.io/site_Hamburgueria/?authuser=1">
+        <div class="card-imagem" style="background-image: url('projeto1.png');"></div>
+        <div class="card-info">
+          <h3>Red Burguer</h3>
+          <p>HTML • CSS</p>
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <div class="grade-projetos">
+        <!-- Projeto 2 -->
+        <div class="card-projeto"
+            data-titulo="Bitmap Photography"
+            data-descricao="Site elegante para um estúdio de fotografia com layout fluido e minimalista."
+            data-imagem="projeto2.png"
+            data-link="https://samaramarcelina.github.io/site_2/?authuser=1">
+          <div class="card-imagem" style="background-image: url('projeto2.png');"></div>
+          <div class="card-info">
+            <h3>Bitmap Photography</h3>
+            <p>HTML • CSS</p>
+          </div>
+        </div>
+    </div>
+
+
+
+
+     <div class="grade-projetos">
+        <!-- Projeto 3 -->
+        <div class="card-projeto"
+            data-titulo="Belara Architecture"
+            data-descricao="Portfólio para escritório de arquitetura, focado em elegância e identidade visual."
+            data-imagem="projeto3.png"
+            data-link="https://samara996.github.io/Site_Architeture/?authuser=1">
+          <div class="card-imagem" style="background-image: url('projeto3.png');"></div>
+          <div class="card-info">
+            <h3>Belara Architecture</h3>
+            <p>HTML • CSS</p>
+          </div>
+        </div>
+    </div>
+   
+</section>
+
+
+
+  <!-- Modal -->
+  <div id="modal-geral" class="modal" aria-hidden="true">
+    <div class="modal-conteudo" role="dialog" aria-modal="true">
+      <button class="fechar-x" id="fecharModal"><i data-lucide="x"></i></button>
+      <div class="modal-imagem" id="modal-imagem"></div>
+      <div class="modal-corpo">
+        <h3 id="modal-titulo">Título do Projeto</h3>
+        <p id="modal-descricao">Descrição do projeto ficará aqui.</p>
+        <div class="modal-acoes">
+          <a id="modal-link" class="btn btn-github" href="#" target="_blank" rel="noopener">
+            <i data-lucide="github"></i> Ver no GitHub
+          </a>
+          <button class="btn btn-fechar" id="btn-fechar">
+            <i data-lucide="x-circle"></i> Fechar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+
+
+    const cardsProjeto = document.querySelectorAll('.card-projeto');
+    const modal = document.getElementById('modal-geral');
+    const modalImagem = document.getElementById('modal-imagem');
+    const modalTitulo = document.getElementById('modal-titulo');
+    const modalDescricao = document.getElementById('modal-descricao');
+    const modalLink = document.getElementById('modal-link');
+    const fecharModal = document.getElementById('fecharModal');
+    const btnFechar = document.getElementById('btn-fechar');
+
+
+    cardsProjeto.forEach(card => {
+      card.addEventListener('click', () => {
+        const titulo = card.getAttribute('data-titulo');
+        const descricao = card.getAttribute('data-descricao');
+        const imagem = card.getAttribute('data-imagem');
+        const link = card.getAttribute('data-link');
+
+
+        modalImagem.style.backgroundImage = `url(${imagem})`;
+        modalTitulo.textContent = titulo;
+        modalDescricao.textContent = descricao;
+        modalLink.href = link;
+
+
+        modal.style.display = 'flex';
+        modal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+
+    [fecharModal, btnFechar].forEach(botao => {
+      botao.addEventListener('click', () => {
+        modal.style.display = 'none';
+        modal.setAttribute('aria-hidden', 'true');
+      });
+    });
+
+
+    window.addEventListener('click', e => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+
+  <section id="contatc" class="contato">
+  <h2>Contato</h2>
+  <p class="subtitulo" id="contatopag">Entre em contato comigo</p>
+  
+
+  <form id="formContato">
+    <div class="campo">
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+    </div>
+
+    <div class="campo">
+      <label for="telefone">Telefone</label>
+      <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+    </div>
+
+    <div class="campo">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+    </div>
+
+    <div class="campo">
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+    </div>
+
+    <button type="submit" class="botao-enviar">Enviar</button>
+  </form>
+
+  <p id="mensagemSucesso" class="mensagem-sucesso"></p>
+</section>
+
+<script>
+document.getElementById('formContato').addEventListener('submit', function(event) {
+  event.preventDefault(); // impede o envio real
+
+  const nome = document.getElementById('nome').value.trim();
+  const telefone = document.getElementById('telefone').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const mensagem = document.getElementById('mensagem').value.trim();
+  const msgSucesso = document.getElementById('mensagemSucesso');
+
+  if (!nome || !telefone || !email || !mensagem) {
+    alert('Por favor, preencha todos os campos antes de enviar.');
+    return;
+  }
+
+  msgSucesso.style.display = 'block';
+  msgSucesso.textContent = 'Mensagem enviada com sucesso! Obrigada por entrar em contato 💖';
+
+  // limpa os campos
+  document.getElementById('formContato').reset();
+
+  // oculta mensagem após 5 segundos
+  setTimeout(() => msgSucesso.style.display = 'none', 5000);
+});
+</script>
+<script src="contato.js"></script>
+
+<footer class="footer">
+    samaramarcelina977@gmail.com <br>
+    (31) 99904-0524
+</footer>
+<script>
+function dark() {
+  document.body.classList.toggle("darkmode");
+}
+</script>
+</body>
+</html>
